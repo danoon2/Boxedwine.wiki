@@ -11,6 +11,7 @@ Boxedwine is open source and released under the terms of the GNU General Public 
 * Runs in a browser with Emscripten (wasm and asm.js)
 * Runs on Windows, Mac, Raspberry Pi and Linux
 * Runs on x86, x64, Armv7 and Arm8
+* Can run multiple version of Wine, from 1.8 to 5.0
 
 # Documentation
 * [Upcoming Features](https://github.com/danoon2/Boxedwine/wiki/Roadmap-Features)
