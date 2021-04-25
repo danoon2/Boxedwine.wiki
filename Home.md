@@ -6,12 +6,13 @@ Boxedwine is open source and released under the terms of the GNU General Public 
 
 # Features
 
-    Runs 16-bit Windows applications
-    Runs 32-bit Windows applications
-    Runs in a browser with Emscripten (wasm and asm.js)
-    Runs on Windows, Mac and Linux
+* Runs 16-bit Windows applications
+* Runs 32-bit Windows applications
+* Runs in a browser with Emscripten (wasm and asm.js)
+* Runs on Windows, Mac, Raspberry Pi and Linux
+* Runs on x86, x64, Armv7 and Arm8
 
 # Documentation
-[Troubleshooting Games/Apps](https://github.com/danoon2/Boxedwine/wiki/Troubleshooting-Games-Apps)
-
-[Developer Debugging](https://github.com/danoon2/Boxedwine/wiki/Developer-Debugging)
+* [Upcoming Features](https://github.com/danoon2/Boxedwine/wiki/Roadmap-Features)
+* [Troubleshooting Games/Apps](https://github.com/danoon2/Boxedwine/wiki/Troubleshooting-Games-Apps)
+* [Developer Debugging](https://github.com/danoon2/Boxedwine/wiki/Developer-Debugging)
