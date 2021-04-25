@@ -28,3 +28,6 @@ Freetype 2.8.1 broke the Wine build. So for Wine versions 2.18 or later, Freetyp
 9. When it is all done, you should have some zipped up wine files in the ~/boxedwine-source/tools/buildWine directory.
 10. These zips only contain Wine, not the full file system. But the Wine zip files do contain a depends.txt file that tells Boxedwine to also load debian10.zip. If you would prefer to only have 1 file system zip file, the Wine zip and Debian 10 zip files can be merged together.
 11. To prevent Wine creating the .wine directory when launching Boxedwine, I will run something like Winecfg with the new file system, then copy the premade /home/username/.wine folder in the Wine file system.
+
+### Toubleshooting
+If you get any build errors, like __acrt_iob_func undefined, try deleting the wine-git directory and build again.
