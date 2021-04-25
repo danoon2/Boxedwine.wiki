@@ -12,3 +12,4 @@ Boxedwine is open source and released under the terms of the GNU General Public 
     Runs on Windows, Mac and Linux
 
 # Documentation
+[Troubleshooting Games/Apps](https://github.com/danoon2/Boxedwine/wiki/Troubleshooting-Games-Apps)
