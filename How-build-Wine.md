@@ -1,4 +1,4 @@
-How To Build Wine
+These instructions will allow you to build your own version of Wine that can be used by Boxedwine.  I doubt very many people will every need to do this, but if you need a specific patch included in a particular version of Wine to run a particular game/app, then this is a good place to start.
 
 This will build different versions of Wine, including the custom winex11.drv.so replacement that Boxedwine needs.
 
