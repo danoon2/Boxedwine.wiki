@@ -1,7 +1,7 @@
 ### In Progress
 
-1. Improve performance on Raspberry Pi (In progress for 64-bit OS)
-2. Make official build for Mac Intel/Arm (In progress)
+1. Improve performance on Raspberry Pi for 64-bit OS
+2. Make official build for Mac Intel/Arm
 
 ### Soon
 
