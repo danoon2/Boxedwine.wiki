@@ -21,7 +21,7 @@ Freetype 2.8.1 broke the Wine build. So for Wine versions 2.18 or later, Freetyp
 > * Unzip the file, for example, "tar -xvf oss-v4.2-build2019-src-gpl.tar.bz2"
 > * Make directory: "sudo mkdir -p /usr/lib/oss/include/sys"
 > * copy include/soundcard.h to /usr/lib/oss/include/sys/soundcard.h: "sudo cp include/soundcard.h /usr/lib/oss/include/sys/"
-5. In your home directory, checkout Boxedwine with this command "git clone https://git.code.sf.net/p/boxedwine/source boxedwine-source"
+5. In your home directory, checkout Boxedwine with this command "git clone https://github.com/danoon2/Boxedwine.git"
 6. Change directory to "cd ~/boxedwine-source/tools/buildWine"
 7. Run script with Bash "bash buildAll.sh"
 8. The script will ask for sudo access to install Wine into /opt. It will then zip it up. This is why its best to this in a VM instead on a real machine.
