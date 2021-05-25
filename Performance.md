@@ -1,6 +1,6 @@
 3 kinds of CPU emulation:
 1. Binary Translator (BT) - All CPU instructions are translated to the host's native CPU instruction set. This is also multi-threaded.
-2. Just in Time (JIT) - This is the normal emulation which dynamically inlines often used code block.
+2. Just in Time (JIT) - This is the normal emulation which dynamically inlines often used code blocks.
 3. Normal - No dynamic code
 
 Build 21.0.0
