@@ -5,7 +5,7 @@
 
 Build 21.0.0
 ||Core i7 6700K Win64 (BT)|Core i7 6700K Win32 (JIT)|Raspberry Pi 64-bit (BT)
-|---|---|---|
+|---|---|---|---|
 |MDK Perf - OpenGL|1250 (MAX)|73|FAILED
 |MDK Perf - GDI|1050|74|132
 |Quake 2 800x600 OpenGL|355.5 fps|71.7 fps|29.2
