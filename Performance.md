@@ -10,6 +10,6 @@ Build 21.0.0
 |MDK Perf - GDI|1050|74|
 |Quake 2 800x600 OpenGL|355.5 fps|71.7 fps|
 |Quake 2 800x600 Software|54.7 fps|5.3 fps|
-|3D Mark 2001 SE|23367|
+|3D Mark 2001 SE|23367||
 
 `Quake 2 command line: +timedemo 1 +map demo1.dm2`
