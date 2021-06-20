@@ -46,7 +46,7 @@ ninja -C ~/mesa/build
 ```
 11) Copy libOSMesa to Boxedwine
 ```
-../build/src/gallium/targets/osmesa/libOSMesa.8.dylib to ~/Boxedwine/lib/mac/precompiledMac  (or wherever the Boxedwine source is)
+cp ../build/src/gallium/targets/osmesa/libOSMesa.8.dylib ~/Boxedwine/lib/mac/precompiledMac  (or wherever the Boxedwine source is)
 ```
 12) Copy libglapi to Boxedwine
 ``` 
