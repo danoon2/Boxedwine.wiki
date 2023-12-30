@@ -5,7 +5,7 @@
 
 Update (12/30/2023)
 1. Armv8 on Raspberry Pi is working well, just a couple bugs left, mainly around 16-bit apps
-2. Mac Intel builds are available on the build server (click green dot next to checkin on main page)
+2. Mac Intel builds are available on the build server (click green check next to checkin, then click "details", then click artifacts on top right of Jenkins)
 3. Mac Arm still has some issues, mainly around the 16k page size and trying to emulate a 4k page size
 
 ### Sometime in the distant future
