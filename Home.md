@@ -14,7 +14,5 @@ Boxedwine is open source and released under the terms of the GNU General Public 
 * Can run multiple version of Wine, from 1.8 to 5.0
 
 # Documentation
-* [Upcoming Features](https://github.com/danoon2/Boxedwine/wiki/Roadmap-Features)
-* [Troubleshooting Games/Apps](https://github.com/danoon2/Boxedwine/wiki/Troubleshooting-Games-Apps)
-* [Developer Debugging](https://github.com/danoon2/Boxedwine/wiki/Developer-Debugging)
-* [How to build Wine](https://github.com/danoon2/Boxedwine/wiki/How-build-Wine)
+
+https://github.com/danoon2/Boxedwine/tree/master/docs
